@@ -13,6 +13,6 @@ Frontend Developer building responsive web interfaces. Currently diving deep int
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=dev-asif-shaikh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=dev-asif-shaikh&icon=3&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=dev-asif-shaikh&icon=3&color=1)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
